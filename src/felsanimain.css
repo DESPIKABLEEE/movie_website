@@ -1,0 +1,52 @@
+.main_content{
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 0 20px;
+}
+
+.card{
+    width: 250px;
+    height: 450px;
+    /* background-color: wheat; */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+}
+
+.slika_filma{
+    flex: 1;
+    overflow: hidden;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.slika_filma img {
+    width: 100%;
+    height: auto;
+    max-height: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.opis_filma{
+    flex-shrink: 0;
+    height: 60px;
+    padding: 10px;
+    color: rgb(160, 28, 28);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.naziv_filma{
+    padding: 0px 0px 5px;
+    color: rgba(235, 235, 235, 0.9);
+    font-size: 14px;
+    font-weight: bold;
+}
+.godine_minute{
+    color: rgba(209, 209, 209, 0.695);
+}
